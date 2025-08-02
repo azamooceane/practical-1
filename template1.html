@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Générateur de CV</title>
+ <style>
+ body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  margin: 0;
+}
+.container {
+  width: 80%;
+  max-width: 1000px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+header {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+section h2 {
+  font-size: 22px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+.skills, .languages {
+  display: flex;
+  flex-wrap: wrap;
+}
+.skill, .language {
+  background: #f0f0f0;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Contenu du CV -->
+  <div class="container" id="cv-content" style=>
+    <header>
+      <img id="photo" src="carole.JPG" alt="Photo de profil" style="width: 100px; height: 140px; border:4px solid #555;">
+      <div>
+        <h1 id="name"></h1>
+        <p id="title"></p>
+        <p id="contact"></p>
+      </div>
+    </header>
+    <section>
+      <h2>Profil</h2>
+      <p id="profile"></p>
+    </section>
+    <section>
+      <h2>Compétences Techniques</h2>
+      <div class="skills" id="skills"></div>
+    </section>
+    <section>
+      <h2>Expérience Professionnelle</h2>
+      <div id="experience"></div>
+    </section>
+    <section>
+      <h2>Formation</h2>
+      <div id="education"></div>
+    </section>
+    <section>
+      <h2>Langues</h2>
+      <div class="languages" id="languages"></div>
+    </section>
+    <section>
+      <h2>Centres d’Intérêt</h2>
+      <ul id="interests"></ul>
+    </section>
+  </div>
+
+  <script src="src/main.js"></script>
+  
+</body>
+</html>

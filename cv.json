@@ -1,0 +1,47 @@
+{
+  "name": "Océane Azamo",
+  "title": "Développeuse Frontend",
+  "photo": "carole.JPG",
+  "contact": {
+    "email": "oceane@example.com",
+    "phone": "+237 6 12 34 56 78",
+    "address": "Douala, Cameroun"
+  },
+  "profile": "Développeuse passionnée avec 3 ans d'expérience dans le développement frontend, spécialisée dans les interfaces modernes et l'optimisation des performances web.",
+  "skills": ["HTML5 / CSS3", "JavaScript (ES6+)", "React.js", "Bootstrap", "Git & GitHub", "API REST"],
+  "experience": [
+    {
+      "role": "Développeuse Frontend",
+      "company": "Startup U",
+      "date": "Janvier 2022 - Présent",
+      "tasks": [
+        "Création et maintenance d'interfaces utilisateurs en React.js",
+        "Collaboration avec les designers pour intégrer des maquettes Figma",
+        "Optimisation des performances et SEO du site web"
+      ]
+    },
+    {
+      "role": "Stagiaire Développeuse",
+      "company": "Entreprise Y",
+      "date": "Juin 2021 - Décembre 2021",
+      "tasks": [
+        "Participation au développement de fonctionnalités e-commerce",
+        "Correction de bugs et amélioration de l'expérience utilisateur"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master en Informatique",
+      "school": "Université de Douala",
+      "date": "2018 - 2021"
+    },
+    {
+      "degree": "Licence en Informatique",
+      "school": "Université de Douala",
+      "date": "2015 - 2018"
+    }
+  ],
+  "languages": ["Français (Courant)", "Anglais (Intermédiaire)"],
+  "interests": ["Technologie et innovation", "Lecture et écriture", "Voyages et cultures"]
+}

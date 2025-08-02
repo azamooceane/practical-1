@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Générateur de CV</title>
+ <style>
+  body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ece9e6, #ffffff);
+      color: #333;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 950px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .container:hover {
+      transform: scale(1.01);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      border-bottom: 3px solid #eee;
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+    }
+
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      margin-right: 25px;
+      border: 4px solid #007bff;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+      color: #007bff;
+    }
+
+    header p {
+      margin: 6px 0;
+      color: #666;
+      font-size: 15px;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    section h2 {
+      font-size: 22px;
+      color: #007bff;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+
+    .skills, .languages {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill, .language {
+      background: #eef4ff;
+      color: #007bff;
+      font-weight: bold;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+    .skill:hover, .language:hover {
+      background: #007bff;
+      color: white;
+    }
+
+    .experience-item, .education-item {
+      margin-bottom: 20px;
+      padding: 12px 15px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      transition: transform 0.2s ease, background 0.3s ease;
+    }
+    .experience-item:hover, .education-item:hover {
+      transform: translateX(5px);
+      background: #eef4ff;
+    }
+
+    .experience-item h3, .education-item h3 {
+      margin: 0;
+      font-size: 18px;
+      color: #007bff;
+    }
+
+    .experience-item p, .education-item p {
+      margin: 3px 0;
+      color: #555;
+      font-size: 14px;
+    }
+
+    ul {
+      margin: 5px 0 0 20px;
+      color: #444;
+    }
+
+    ul li {
+      margin-bottom: 5px;
+      font-size: 14px;
+    }
+    
+    
+  </style>
+</head>
+<body>
+
+  <!-- Contenu du CV -->
+  <div class="container" id="cv-content" style=>
+    <header>
+      <img id="photo" src="carole.JPG" alt="Photo de profil" style="width: 100px; height: 140px; border:4px solid #555;">
+      <div>
+        <h1 id="name"></h1>
+        <p id="title"></p>
+        <p id="contact"></p>
+      </div>
+    </header>
+    <section>
+      <h2>Profil</h2>
+      <p id="profile"></p>
+    </section>
+    <section>
+      <h2>Compétences Techniques</h2>
+      <div class="skills" id="skills"></div>
+    </section>
+    <section>
+      <h2>Expérience Professionnelle</h2>
+      <div id="experience"></div>
+    </section>
+    <section>
+      <h2>Formation</h2>
+      <div id="education"></div>
+    </section>
+    <section>
+      <h2>Langues</h2>
+      <div class="languages" id="languages"></div>
+    </section>
+    <section>
+      <h2>Centres d’Intérêt</h2>
+      <ul id="interests"></ul>
+    </section>
+  </div>
+
+  <script src="src/main.js"></script>
+  
+</body>
+</html>

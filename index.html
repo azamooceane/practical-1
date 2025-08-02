@@ -1,0 +1,45 @@
+<!DOCTYPE html> 
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choisissez votre modèle de CV</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; text-align: center; }
+    h2 { margin-top: 30px; }
+    .templates { display: flex; justify-content: center; gap: 30px; margin-top: 30px; }
+    .template { background: white; border: 1px solid #ccc; padding: 10px; width: 200px; cursor: pointer; }
+    .template img { width: 100%; }
+    .template:hover { transform: scale(1.05); }
+  </style>
+</head>
+<body>
+  <h2>Choisissez un modèle de CV</h2>
+  <div class="templates">
+    <div class="template" data-template="template1.html">
+      <img src="template1.png.jpg" alt="CV Moderne">
+      <p>CV Moderne</p>
+    </div>
+    <div class="template" data-template="template2.html">
+      <img src="template2.png.jpg" alt="CV Classique">
+      <p>CV Classique</p>
+    </div>
+    <div class="template" data-template="template3.html">
+      <img src="template3.png.jpg" alt="CV Créatif">
+      <p>CV Créatif</p>
+    </div>
+  </div>
+
+  <script>
+    // Sélectionner tous les templates et ajouter un écouteur de clic
+    document.querySelectorAll('.template').forEach(template => {
+      template.addEventListener('click', () => {
+        const selectedTemplate = template.getAttribute('data-template');
+        localStorage.setItem('selectedTemplate', selectedTemplate);
+        window.location.href = "upload.html"; // Redirige vers la page d'upload JSON
+      });
+    });
+  </script>
+  <script src="src/main.js"></script>
+</body>
+</html>

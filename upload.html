@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uploader votre JSON</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding: 50px;
+    }
+    #fileInput {
+      margin-top: 20px;
+     
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h2>Uploader votre fichier JSON pour générer votre CV</h2>
+  <button onclick="document.getElementById('fileInput').click()">Choisir un fichier JSON</button>
+  <input type="file" id="fileInput" accept=".json" style="display:none;">
+
+  <script>
+    document.getElementById("fileInput").addEventListener("change", function(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const jsonText = e.target.result;
+          JSON.parse(jsonText); // Vérifie si JSON valide
+          localStorage.setItem("cvData", jsonText);
+
+          const template = localStorage.getItem("selectedTemplate");
+          if (template) {
+            window.location.href = template;
+          } else {
+            alert("Aucun template sélectionné !");
+            window.location.href = "index.html";
+          }
+        } catch (err) {
+          alert("Fichier JSON invalide !");
+        }
+      };
+      reader.readAsText(file);
+    });
+
+  </script>
+  <script src="src/main.js"></script>
+</body>
+</html>
